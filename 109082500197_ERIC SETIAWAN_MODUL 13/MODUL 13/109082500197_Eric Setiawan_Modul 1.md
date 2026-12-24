@@ -1361,7 +1361,7 @@ int main() {
 
 ##### Output Soal 1
 
-![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-3/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%203/MODUL%203/Output/soal1.png)
+![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-13/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%2013/MODUL%2013/Output/soal1.png)
 
 ## penjelasan unguided 1
 Program ini buat latihan multi linked list, yaitu list induk yang setiap elemennya punya list anak sendiri. Kodenya dipecah jadi tiga file. multilist.h isinya struct untuk induk dan anak, serta daftar fungsi. Dua-duanya berbentuk doubly linked list, jadi bisa nunjuk ke depan (next) dan ke belakang (prev). File multilist.cpp isinya fungsi buat bikin list, nambah data (insertFirst, insertAfter, insertLast), nyari data (findElm), ngehapus data (delP, delPAnak, delAll), nampilin data (printInfo), dan ngitung jumlahnya (nbList, nbListAnak). Kalau induk dihapus, semua anaknya juga ikut dihapus. Di main.cpp, dibuat tiga induk yaitu 10, 20, dan 30, lalu masing-masing diisi anak. Induk 10 punya anak 101, 102, 103, induk 20 punya 201, dan induk 30 punya 301 dan 302. Jumlah induknya 3, dan jumlah anak induk 10 juga 3. Setelah itu anak 102 dan induk 20 dihapus, jadi sisanya induk 10 (101, 103) dan induk 30 (301, 302). Terakhir delAll ngehapus semuanya, sehingga muncul "List induk kosong".
@@ -1614,7 +1614,7 @@ int main() {
 
 ##### Output Soal 2
 
-![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-3/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%203/MODUL%203/Output/soal1.png)
+![Screenshot Output Unguided 1_1](https://github.com/ericstwn/109082500197_Eric-Setiawan_Modul-13/blob/main/109082500197_ERIC%20SETIAWAN_MODUL%2013/MODUL%2013/Output/soal2.png)
 
 ## penjelasan unguided 2 pointer
 Program ini buat ngelola data mahasiswa pakai circular linked list, yaitu data berantai yang elemen terakhirnya nyambung lagi ke elemen pertama. Kodenya dipecah jadi tiga file. circularlist.h isinya struct mahasiswa (nama, nim, jenis kelamin, ipk), struct untuk elemen dan list, serta daftar fungsi. File circularlist.cpp isinya fungsi buat bikin list, nambah data (insertFirst, insertAfter, insertLast), ngehapus data (deleteFirst, deleteAfter, deleteLast), nyari mahasiswa berdasarkan nim (findElm), dan nampilin data (printInfo). Karena list-nya muter, perulangannya pakai do-while dan berhenti kalau sudah balik lagi ke elemen pertama. Di main.cpp, fungsi createData dipakai buat bikin data mahasiswa baru biar kodenya tidak diulang-ulang. Data dimasukin dari depan, belakang, atau disisipin setelah nim tertentu. Hasil akhirnya urut dari nim 01 sampai 08, yaitu Ali, Bobi, Cindi, Danu, Eli, Fahmi, Gita, dan Hilmi. Fungsi hapus sudah dibuat tapi belum dipakai di program ini.
